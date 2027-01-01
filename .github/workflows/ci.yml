@@ -40,7 +40,7 @@ jobs:
       - name: Test
         run: go test -race -cover ./...
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
           working-directory: backend
@@ -64,7 +64,7 @@ jobs:
         working-directory: mobile
     steps:
       - uses: actions/checkout@v7
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version: 3.47.9
           channel: stable
